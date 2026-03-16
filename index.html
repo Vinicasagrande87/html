@@ -3,48 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> aplicações front-end </title><!--titulo que vai na aba da web-->
+    <title>Aplicações Front-end</title>
     <link rel="stylesheet" href="style.css">
 </head>
+<body>
 
-<body><!--o que vai vifacar visivel na minha pagina(corpo da pagina)-->
+    <header>
+        <img src="logo.png" alt="Logo">
+        <h1>Meu Site</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+            <a href="https://www.linkedin.com/in/vinicius-casagrande-95156936b/" target="_blank">Visitar meu Linkedin</a>
+        </nav>
+    </header>
 
-    <header><!--inicio do cabeçalho-->
-        <h1> Meu site </h1><!--tiulo principal do site-->
-        <img src = "logo.png" alt="Logo" width="200"><!--tag para incluir imagens-->
-        <nav> <!--tag para ir para outras paginas, interna ou externa-->
-            <a href="#">home</a><!--tag para ir para home do site-->
-            <a href="#">sobre</a><!-- tag para ir para pagina com titulo SOBRE-->
-            <a href="#">contato</a>
-            <a href = "https://www.linkedin.com/in/vinicius-casagrande-95156936b/
-            "target="_blank">Visitar meu Linkedin</a>
-        </nav> <!--fim da tag de navegação-->
-    </header><!--fim do cabeçalho-->
+    <main>
+        <section>
+            <h2>Conteúdo Principal</h2>
+            <div class="assunto-card">
+                <h3>Título de Divisão de Assunto</h3>
+                <h4>Primeiro Assunto</h4>
+                <p>Conceito do assunto detalhado aqui para melhor visualização.</p>
+            </div>
+            
+            <button class="btn-tooltip" data-tooltip="Saiba mais sobre o projeto">
+                Ver Detalhes
+            </button>
+        </section>
 
-   <main><!-- tag que armazena dados centrais do site, como informações, promoções, imagens ...-->
-   <h2> Conteudo Principal </h2>
-   <section>
-    <h3>Título de Divisão de Assunto</h3>
-    <h4> Primeiro Assunto </h4>
-    <p>
-        conceitodo assunto
-    </p>
-   </section>
+        <aside>
+            <h3>Links Relacionados</h3>
+            <a href="https://www.globo.com/" target="_blank">Globo</a>
+            <a href="https://www.clicrbs.com.br/" target="_blank">RBS</a>
+        </aside>
+    </main>
 
-   <aside>
-    <h3> Link Relacionados </h3>
-    <a href = "https://www.globo.com/"target="_blank">Globo</a><br>
-    <a href = "https://www.clicrbs.com.br/"target="blank">RBS</a><br><br>
-   </aside>
+    <footer>
+        <div class="footer-links">
+            <a href="#">Mapa do Site</a>
+            <a href="#">Termos</a>
+        </div>
+        <h5>Obrigado por nos visitar!</h5>
+        <p>Copyright 2026</p>
+    </footer>
 
-   </main><!--fim da tag de armazenamento central-->
-
-   
-   <footer> 
-    <a href = "#">Mapa do Site</a>
-    <a href = "#">Termos</a>
-    <h5> Obrigado por nos visitar !!!!!</h5>
-    <p> Copyright 2026</p>
-   </footer> 
-</body><!--fim da tqag que armazena informações que vão no corpo do site-->
+</body>
 </html>

@@ -1,14 +1,15 @@
-/* 1. CONFIGURAÇÃO GERAL (A CAIXA MÃE) */
+/* 1. CONFIGURAÇÃO GERAL */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
     display: flex;
     flex-direction: column; 
-    min-height: 100vh;      
+    min-height: 100vh;
+    background-color: #f4f4f4;
 }
 
-/* 2. CABEÇALHO (O TOPO) - Já ajustado com o Logo na esquerda */
+/* 2. CABEÇALHO */
 header {
     display: flex;
     flex-direction: column; 
@@ -22,7 +23,7 @@ header {
 }
 
 header img {
-    width: 120px;           
+    width: 100px;           
     position: absolute;     
     left: 20px;             
     top: 50%;               
@@ -32,11 +33,10 @@ header img {
 header h1 {
     margin: 0;
     font-size: 28px;
-    text-align: center;     
 }
 
 header nav {
-    margin-top: 10px;       
+    margin-top: 15px;       
 }
 
 header nav a {
@@ -46,60 +46,63 @@ header nav a {
     font-weight: bold;
 }
 
-/* 3. CONTEÚDO CENTRAL (O MEIO) */
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* 3. CONTEÚDO CENTRAL */
 main {
-    display: flex;         
+    display: flex;          
     flex: 1;               
     gap: 20px;             
     padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-/* SEÇÃO PRINCIPAL - Agora com divisão interna para os cards de assunto */
 section {
     flex: 3;               
     border: 2px solid #333;
     padding: 20px;
     background-color: #fff;
-    
-    /* Adicionando divisão interna: os assuntos ficam em lista vertical */
     display: flex;
     flex-direction: column;
     gap: 15px; 
 }
 
-/* Exemplo de como organizar um "Assunto" dentro da section */
 .assunto-card {
     border-bottom: 1px solid #ddd;
-    padding-bottom: 10px;
+    padding-bottom: 15px;
 }
 
-/* ASIDE (BARRA LATERAL) - Organizando os links relacionados */
+/* BARRA LATERAL */
 aside {
     flex: 1;               
     border: 2px solid #333;
     padding: 20px;
     background-color: #f9f9f9;
-
-    /* Organiza os links em uma coluna certinha */
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
     gap: 10px;
 }
 
 aside h3 {
     margin-top: 0;
     border-bottom: 1px solid #333;
-    width: 100%;
 }
 
-/* 4. RODAPÉ (A BASE) - Dividindo em linhas para ficar organizado */
+aside a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* 4. RODAPÉ */
 footer {
     padding: 20px;
     background-color: #d3d3d3;
     border-top: 2px solid #333;
-
-    /* Divisão interna: Mapa do site em cima, Copyright embaixo */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -111,7 +114,32 @@ footer {
     gap: 20px;
 }
 
-.footer-links a {
-    text-decoration: none;
-    font-size: 14px;
+/* 5. TOOLTIP (Lógica que você solicitou) */
+.btn-tooltip {
+    position: relative;
+    padding: 10px 20px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.btn-tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 12px;
+}
+
+.btn-tooltip:hover::after {
+    visibility: visible;
+    opacity: 1;
 }
